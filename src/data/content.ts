@@ -1,30 +1,67 @@
 export const PHONE = '(954) 000-0000'
 
-export const services = [
+export type ServiceIconName =
+  | 'spring'
+  | 'off-track'
+  | 'opener'
+  | 'cable'
+  | 'roller'
+  | 'remote'
+  | 'new-door'
+  | 'maintenance'
+
+export const services: {
+  title: string
+  description: string
+  icon: ServiceIconName
+}[] = [
   {
-    title: 'Garage Door Repair',
+    title: 'Broken Spring Repair',
     description:
-      'From broken springs and snapped cables to damaged panels and malfunctioning openers, we diagnose and fix the full range of garage door problems fast.',
+      'Torsion springs and extension springs carry the full weight of your garage door, and a broken garage door spring is dangerous to handle yourself. Our licensed technicians provide fast, safe garage door spring repair and replacement',
+    icon: 'spring',
   },
   {
-    title: 'Spring Repair',
+    title: 'Door Off Track',
     description:
-      'Torsion and extension springs bear the full weight of your door. A broken spring is unsafe to operate — our technicians replace springs quickly and correctly.',
+      'A door that has jumped its track is a safety hazard and should not be forced. We realign rollers and tracks so your door glides smoothly again.',
+    icon: 'off-track',
   },
   {
-    title: 'Opener Repair',
+    title: 'Opener Repair and Installation',
     description:
-      'We service chain-drive, belt-drive, and screw-drive openers from all major manufacturers, getting your automatic door back in working order.',
+      'We repair and install chain-drive, belt-drive, and screw-drive openers from all major manufacturers, getting your automatic door back in working order.',
+    icon: 'opener',
   },
   {
-    title: 'Cable Repair',
+    title: 'Broken Cable Installation',
     description:
-      "Florida's humid climate causes cables to fray and snap over time. We replace worn cables before they become a safety hazard.",
+      "Florida's humid climate causes lift cables to fray and snap over time. We install new cables before they become a safety hazard.",
+    icon: 'cable',
   },
   {
-    title: 'Off-Track Repair',
+    title: 'Garage Door Roller Repair',
     description:
-      'A door that has jumped its track is a safety hazard and should not be forced. We realign or replace tracks so your door runs smoothly again.',
+      'Worn or cracked rollers cause grinding, sticking, and off-track doors. We replace them with durable rollers built for daily use.',
+    icon: 'roller',
+  },
+  {
+    title: 'Remote Repair',
+    description:
+      'From dead batteries to failed circuit boards, we diagnose remote and keypad issues and get your opener responding reliably again.',
+    icon: 'remote',
+  },
+  {
+    title: 'New Door Installation',
+    description:
+      'Upgrading to a new garage door improves curb appeal, security, and energy efficiency. We help you choose and install the right door for your home.',
+    icon: 'new-door',
+  },
+  {
+    title: 'Garage Door Maintenance',
+    description:
+      'Routine lubrication, hardware tightening, and safety inspections catch small issues before they become expensive repairs.',
+    icon: 'maintenance',
   },
 ]
 
