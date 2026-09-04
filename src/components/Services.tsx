@@ -16,13 +16,19 @@ export default function Services() {
             <div className="flex aspect-square items-center justify-center border-b-4 border-brand bg-black">
               <ServiceIcon name={service.icon} className="h-16 w-16 text-brand" />
             </div>
-            <div className="p-5">
+            <div className="flex flex-col p-5">
               <h3 className="text-base font-semibold text-black">
                 {service.title}
               </h3>
-              <p className="mt-2 text-sm text-neutral-600">
+              <p className="mt-2 flex-1 text-sm text-neutral-600">
                 {service.description}
               </p>
+              <a
+                href="#contact"
+                className="mt-4 inline-block rounded-md border border-black px-4 py-2 text-center text-sm font-semibold text-black hover:bg-black hover:text-brand"
+              >
+                Learn More
+              </a>
             </div>
           </div>
         ))}

@@ -72,6 +72,21 @@ const paths: Record<ServiceIconName, React.ReactNode> = {
       <line x1="16.2" y1="31.8" x2="31.8" y2="16.2" />
     </>
   ),
+  panel: (
+    <>
+      <rect x="8" y="8" width="32" height="32" rx="1.5" />
+      <line x1="8" y1="18.7" x2="40" y2="18.7" />
+      <line x1="8" y1="29.3" x2="40" y2="29.3" />
+      <rect
+        x="12"
+        y="18.7"
+        width="24"
+        height="10.6"
+        rx="1"
+        strokeDasharray="3 3"
+      />
+    </>
+  ),
 }
 
 export default function ServiceIcon({

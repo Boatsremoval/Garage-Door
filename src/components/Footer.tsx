@@ -9,7 +9,9 @@ export default function Footer() {
             <h3 className="text-lg font-semibold text-brand">
               SoFlo Garage Door
             </h3>
-            <p className="mt-2 text-sm">Broward County, Florida</p>
+            <p className="mt-2 text-sm">
+              Broward, Miami-Dade &amp; Palm Beach Counties, FL
+            </p>
             <p className="mt-1 text-sm">{PHONE}</p>
           </div>
           <div>
@@ -22,9 +24,9 @@ export default function Footer() {
           </div>
           <div>
             <h4 className="font-semibold text-brand">Service Areas</h4>
-            <ul className="mt-2 grid grid-cols-2 gap-1 text-sm">
-              {serviceAreas.map((area) => (
-                <li key={area}>{area}</li>
+            <ul className="mt-2 space-y-1 text-sm">
+              {serviceAreas.map((group) => (
+                <li key={group.county}>{group.county}</li>
               ))}
             </ul>
           </div>
