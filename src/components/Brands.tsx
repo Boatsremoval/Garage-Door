@@ -14,7 +14,7 @@ export default function Brands() {
       </div>
 
       <div className="mt-10 overflow-hidden">
-        <div className="flex w-max animate-[marquee_25s_linear_infinite] items-center gap-20 hover:[animation-play-state:paused]">
+        <div className="flex w-max animate-[marquee_25s_linear_infinite] items-center gap-20">
           {[...brands, ...brands].map((brand, i) => (
             <div
               key={`${brand.name}-${i}`}
